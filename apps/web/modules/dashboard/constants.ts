@@ -1,1 +1,0 @@
-export const STATUS_FILTER_KEY = "support-status-filter";

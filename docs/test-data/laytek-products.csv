@@ -1,7 +1,0 @@
-product_id,name,category,brand,price_tnd,currency,stock,availability,short_description,features,badge
-LT-PH-001,iPhone 15 Pro 256GB,Phones,Apple,4599,TND,19,In Stock,"Flagship Apple smartphone with premium titanium design and pro camera.","A17 Pro;256GB storage;120Hz ProMotion;USB-C",Best Seller
-LT-LP-002,MacBook Pro M4 16GB RAM,Laptops,Apple,7899,TND,9,In Stock,"High-performance MacBook Pro for developers, creatives, and power users.","Apple M4 chip;16GB unified memory;512GB SSD;Liquid Retina XDR",New
-LT-GM-003,"RX900 Gaming Monitor 32\"",Gaming,RazeX,1899,TND,8,In Stock,"Immersive curved monitor tuned for competitive gaming sessions.","32-inch display;165Hz refresh rate;1ms response;HDR support",
-LT-HM-004,SmartClean Robo Vacuum S9,Home,HomeIQ,1299,TND,17,In Stock,"Intelligent robot vacuum with app controls and scheduled cleaning.","Smart mapping;Auto dock;HEPA filter;Voice assistant ready",
-LT-PH-005,Pulse Buds ANC,Phones,Pulse,349,TND,42,In Stock,"Compact ANC earbuds for commute, work, and clear voice calls.","Active noise cancellation;24h battery;Bluetooth 5.3;Fast charging",
-LT-LP-006,CoreStation WorkPro,Laptops,Core,5299,TND,6,In Stock,"Reliable workstation laptop for office, coding, and multitasking.","Intel Core Ultra;32GB RAM;1TB SSD;Thunderbolt ports",Pro
