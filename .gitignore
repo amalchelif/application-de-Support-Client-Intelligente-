@@ -46,7 +46,7 @@ guide.md
 
 
 .vercel
-.env*.local
+#.env*.local
 
 # Allow key App Router entry routes to be tracked.
 #apps/
