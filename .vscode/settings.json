@@ -1,0 +1,6 @@
+{
+  "tailwindCSS.experimental.configFile": "packages/ui/src/styles/globals.css",
+  "chat.tools.terminal.autoApprove": {
+    "pnpm": true
+  }
+}

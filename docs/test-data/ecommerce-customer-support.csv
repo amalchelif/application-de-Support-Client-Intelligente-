@@ -1,0 +1,11 @@
+ticket_id,customer_name,order_id,issue_type,priority,status,product_name,payment_method,refund_amount_usd,expected_resolution,agent_note
+T-001,Sarah Blake,ORD-9011,late_delivery,high,open,UltraBook 14 Plus,credit_card,0,2026-04-04,Customer reports package delayed 4 days and requests shipping update
+T-002,Adam Ross,ORD-9012,wrong_item,high,open,AirBuds Pro,paypal,89.99,2026-04-03,Received AirBuds Lite instead of AirBuds Pro
+T-003,Nina Carter,ORD-9013,damaged_item,urgent,open,HomeCam Door,credit_card,119.00,2026-04-02,Camera lens cracked on arrival and packaging looked crushed
+T-004,Leo Martin,ORD-9014,refund_request,medium,pending,PowerBank Slim,apple_pay,29.90,2026-04-05,Customer changed mind and wants a refund before shipment
+T-005,Maya Khan,ORD-9015,warranty_claim,medium,open,SmartWatch X2,debit_card,0,2026-04-08,Watch battery drains in less than 6 hours after 2 months usage
+T-006,Tom Green,ORD-9016,account_access,low,resolved,N/A,N/A,0,2026-04-01,Password reset completed and customer regained account access
+T-007,Emily Stone,ORD-9017,missing_package,urgent,open,UltraBook 14,credit_card,899.00,2026-04-02,Carrier marked delivered but customer did not receive package
+T-008,Chris Hall,ORD-9018,billing_error,high,open,HomeCam 360,credit_card,69.00,2026-04-03,Customer was charged twice for a single order
+T-009,Olivia Reed,ORD-9019,product_question,low,open,SmartWatch Mini,paypal,0,2026-04-06,Asks if SmartWatch Mini supports iOS notifications
+T-010,Daniel Scott,ORD-9020,cancel_order,medium,pending,PowerBank 20000,credit_card,44.50,2026-04-04,Requests cancellation before warehouse shipment confirmation

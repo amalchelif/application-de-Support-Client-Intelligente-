@@ -1,0 +1,58 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+{
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Local env files
+#.env
+#.env.local
+#.env.development.local
+#.env.test.local
+#.env.production.local
+
+
+# sentry env files
+.env.sentry-build-plugin
+
+# Testing
+coverage
+
+# Turbo
+.turbo
+
+# Vercel
+.vercel
+
+# Build Outputs
+.next/
+out/
+build
+dist
+
+
+# Debug
+npm-debug.log*
+
+# Misc
+.DS_Store
+#*.pem
+#.env*.local
+
+# Local planning/guide docs (do not publish)
+docs/guide.md
+guide.md
+
+
+.vercel
+.env*.local
+
+# Allow key App Router entry routes to be tracked.
+#apps/
+#apps/web/
+#apps/web/app/
+#apps/web/app/page.tsx
+#apps/web/app/(dashboard)/
+#apps/web/app/(dashboard)/dashboard/
+#apps/web/app/(dashboard)/dashboard/page.tsx
